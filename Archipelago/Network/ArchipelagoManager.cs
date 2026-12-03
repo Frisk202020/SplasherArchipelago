@@ -80,10 +80,7 @@ namespace Archipelago.Network {
             var bundle = AssetBundle.LoadFromFile(pathRoot + "archipelago");
             Archipelago.Helpers.Assets.LoaderAttribute.LoadAll(bundle);
             bundle.Unload(false);
-
-            var scene = AssetBundle.LoadFromFile(pathRoot + "archipelago_c1");
-            if (scene == null) Core.Static.Error("Failed to load custom C1 scene");
-
+            
             var slotData = ApplyOptions(conf);
             include_keys = (long)slotData["include_keys"];
             LocationCount = (long)slotData["location_count"];

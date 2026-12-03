@@ -9,7 +9,7 @@ namespace Archipelago.Network.Items {
         private readonly string levelName;
         private readonly bool speedrun;
         private Key(uint id, string lvl, bool speedrun) {
-            this.id = id;
+            this.id = id + 1;
             levelName = lvl;
             this.speedrun = speedrun;
         }
